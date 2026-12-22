@@ -7,7 +7,7 @@ a:hover{color:var(--ink);text-decoration-color:currentColor}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .bar,footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 48px;color:var(--dim);font-size:12px;font-weight:400;font-variant-numeric:tabular-nums}
 .bar{padding-block:24px;min-height:67px}
-footer{padding-block:32px 28px;font-size:10px}
+footer{padding-block:32px 28px}
 footer a{text-decoration:none;padding-block:4px}
 main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 5vw;align-content:center;width:100%;max-width:1320px;margin-inline:auto;padding-block:64px}
 h1{margin:0 0 10px;color:var(--ink);font-size:21px;font-weight:400;line-height:1.2}
